@@ -44,7 +44,7 @@ An end-to-end data warehousing solution, from building the warehouse to extracti
 
 ## 📚 Currently Learning
 
-- Leveraging artificial intelligence to increase productivity and learning
+- Leveraging AI to increase productivity and learning
 - Building projects the practical way by following the **SDLC** (Software Development Life Cycle)
 - Developing a deep understanding of the architectures and how to use it effectivly
 - Going deeper into how **ASP.NET Core** works internally
