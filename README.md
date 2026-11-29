@@ -37,7 +37,7 @@ these submissions before they become part of the platform.
 
 > This repository documents the backend engineering work: architecture, technical decisions and the challenges faced. The company's source code is not included due to privacy and intellectual property restrictions.
 
-### [Data Warehouse](https://github.com/JubeirMorad/SQL-Data-Warehouse-Project))
+### [Data Warehouse](https://github.com/JubeirMorad/SQL-Data-Warehouse-Project)
 An end-to-end data warehousing solution, from building the warehouse to extracting actionable insights. Built as a portfolio project to showcase data engineering best practices.
 
 ---
